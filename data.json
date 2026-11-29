@@ -1437,7 +1437,19 @@
       "body_battery_low": null,
       "body_battery_high": null,
       "stress_avg": null,
-      "steps": 17,
+      "steps": 47,
+      "training_readiness": null
+    },
+    {
+      "date": "2026-11-29",
+      "resting_hr": 71,
+      "hrv_avg_ms": null,
+      "sleep_seconds": null,
+      "sleep_score": null,
+      "body_battery_low": 52,
+      "body_battery_high": 53,
+      "stress_avg": 67,
+      "steps": 53,
       "training_readiness": null
     }
   ],
