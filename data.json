@@ -1487,6 +1487,30 @@
       "stress_avg": 17,
       "steps": 5859,
       "training_readiness": null
+    },
+    {
+      "date": "2026-12-03",
+      "resting_hr": null,
+      "hrv_avg_ms": null,
+      "sleep_seconds": null,
+      "sleep_score": null,
+      "body_battery_low": null,
+      "body_battery_high": null,
+      "stress_avg": null,
+      "steps": null,
+      "training_readiness": null
+    },
+    {
+      "date": "2026-12-04",
+      "resting_hr": null,
+      "hrv_avg_ms": null,
+      "sleep_seconds": null,
+      "sleep_score": null,
+      "body_battery_low": null,
+      "body_battery_high": null,
+      "stress_avg": null,
+      "steps": null,
+      "training_readiness": null
     }
   ],
   "activities": [
