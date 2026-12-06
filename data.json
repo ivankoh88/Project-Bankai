@@ -1523,6 +1523,18 @@
       "stress_avg": null,
       "steps": null,
       "training_readiness": null
+    },
+    {
+      "date": "2026-12-06",
+      "resting_hr": 137,
+      "hrv_avg_ms": null,
+      "sleep_seconds": null,
+      "sleep_score": null,
+      "body_battery_low": 78,
+      "body_battery_high": 90,
+      "stress_avg": null,
+      "steps": 7446,
+      "training_readiness": null
     }
   ],
   "activities": [
@@ -2708,6 +2720,32 @@
       "max_hr": 185.0,
       "training_effect_aerobic": 4.099999904632568,
       "training_effect_anaerobic": 2.200000047683716
+    },
+    {
+      "id": 25304460643,
+      "name": "Singapore Running",
+      "type": "running",
+      "start_local": "2026-12-06 05:55:59",
+      "duration_seconds": 1721.51904296875,
+      "distance_m": 5018.9501953125,
+      "calories": 389.0,
+      "avg_hr": 159.0,
+      "max_hr": 174.0,
+      "training_effect_aerobic": 3.200000047683716,
+      "training_effect_anaerobic": 0.0
+    },
+    {
+      "id": 25304516934,
+      "name": "Singapore Running",
+      "type": "running",
+      "start_local": "2026-12-06 06:34:39",
+      "duration_seconds": 189.96299743652344,
+      "distance_m": 534.9199829101562,
+      "calories": 41.0,
+      "avg_hr": 157.0,
+      "max_hr": 169.0,
+      "training_effect_aerobic": 1.2000000476837158,
+      "training_effect_anaerobic": 0.0
     }
   ]
 }
