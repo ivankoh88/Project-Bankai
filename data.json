@@ -1526,14 +1526,26 @@
     },
     {
       "date": "2026-12-06",
-      "resting_hr": 137,
+      "resting_hr": 115,
       "hrv_avg_ms": null,
       "sleep_seconds": null,
       "sleep_score": null,
-      "body_battery_low": 78,
+      "body_battery_low": 75,
       "body_battery_high": 90,
+      "stress_avg": 77,
+      "steps": 8222,
+      "training_readiness": null
+    },
+    {
+      "date": "2026-12-07",
+      "resting_hr": null,
+      "hrv_avg_ms": null,
+      "sleep_seconds": null,
+      "sleep_score": null,
+      "body_battery_low": null,
+      "body_battery_high": null,
       "stress_avg": null,
-      "steps": 7446,
+      "steps": null,
       "training_readiness": null
     }
   ],
