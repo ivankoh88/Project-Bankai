@@ -1571,6 +1571,18 @@
       "stress_avg": null,
       "steps": null,
       "training_readiness": null
+    },
+    {
+      "date": "2026-12-10",
+      "resting_hr": 79,
+      "hrv_avg_ms": null,
+      "sleep_seconds": null,
+      "sleep_score": null,
+      "body_battery_low": 23,
+      "body_battery_high": 23,
+      "stress_avg": null,
+      "steps": 45,
+      "training_readiness": null
     }
   ],
   "activities": [
