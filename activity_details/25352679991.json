@@ -1,0 +1,1192 @@
+{
+  "activity_id": 25352679991,
+  "laps": [
+    {
+      "lap_index": 1,
+      "distance_m": 1000.0,
+      "duration_seconds": 409.037,
+      "avg_pace_sec_per_km": 409.037,
+      "avg_hr": 143,
+      "max_hr": 155,
+      "intensity_type": "INTERVAL"
+    },
+    {
+      "lap_index": 2,
+      "distance_m": 1000.0,
+      "duration_seconds": 379.096,
+      "avg_pace_sec_per_km": 379.096,
+      "avg_hr": 156,
+      "max_hr": 161,
+      "intensity_type": "INTERVAL"
+    },
+    {
+      "lap_index": 3,
+      "distance_m": 1000.0,
+      "duration_seconds": 362.911,
+      "avg_pace_sec_per_km": 362.911,
+      "avg_hr": 163,
+      "max_hr": 171,
+      "intensity_type": "INTERVAL"
+    },
+    {
+      "lap_index": 4,
+      "distance_m": 769.86,
+      "duration_seconds": 262.612,
+      "avg_pace_sec_per_km": 341.1165666484816,
+      "avg_hr": 169,
+      "max_hr": 175,
+      "intensity_type": "INTERVAL"
+    }
+  ],
+  "hr_zones": [
+    {
+      "zone": 1,
+      "seconds": 6.0,
+      "low_bpm": 112
+    },
+    {
+      "zone": 2,
+      "seconds": 40.999,
+      "low_bpm": 120
+    },
+    {
+      "zone": 3,
+      "seconds": 660.946,
+      "low_bpm": 140
+    },
+    {
+      "zone": 4,
+      "seconds": 674.947,
+      "low_bpm": 160
+    },
+    {
+      "zone": 5,
+      "seconds": 0.0,
+      "low_bpm": 180
+    }
+  ],
+  "timeseries": [
+    {
+      "t": 0,
+      "hr": 95,
+      "pace_sec_per_km": null,
+      "distance_m": 0.0
+    },
+    {
+      "t": 8,
+      "hr": 100,
+      "pace_sec_per_km": null,
+      "distance_m": 0.0
+    },
+    {
+      "t": 15,
+      "hr": 97,
+      "pace_sec_per_km": 3831.4175160233153,
+      "distance_m": 0.3
+    },
+    {
+      "t": 16,
+      "hr": 97,
+      "pace_sec_per_km": 2277.904273585041,
+      "distance_m": 0.7
+    },
+    {
+      "t": 19,
+      "hr": 96,
+      "pace_sec_per_km": 686.8132007588457,
+      "distance_m": 4.0
+    },
+    {
+      "t": 24,
+      "hr": 99,
+      "pace_sec_per_km": 423.5493325491742,
+      "distance_m": 15.0
+    },
+    {
+      "t": 32,
+      "hr": 115,
+      "pace_sec_per_km": 415.4549119475737,
+      "distance_m": 34.0
+    },
+    {
+      "t": 40,
+      "hr": 123,
+      "pace_sec_per_km": 398.4063760157368,
+      "distance_m": 54.0
+    },
+    {
+      "t": 48,
+      "hr": 126,
+      "pace_sec_per_km": 401.4452128735316,
+      "distance_m": 74.0
+    },
+    {
+      "t": 56,
+      "hr": 130,
+      "pace_sec_per_km": 392.6187777616773,
+      "distance_m": 94.4
+    },
+    {
+      "t": 64,
+      "hr": 133,
+      "pace_sec_per_km": 391.08331270364533,
+      "distance_m": 114.9
+    },
+    {
+      "t": 72,
+      "hr": 136,
+      "pace_sec_per_km": 392.6187777616773,
+      "distance_m": 135.4
+    },
+    {
+      "t": 80,
+      "hr": 140,
+      "pace_sec_per_km": 389.71161572351025,
+      "distance_m": 155.8
+    },
+    {
+      "t": 88,
+      "hr": 141,
+      "pace_sec_per_km": 392.6187777616773,
+      "distance_m": 176.1
+    },
+    {
+      "t": 96,
+      "hr": 141,
+      "pace_sec_per_km": 386.8471896491106,
+      "distance_m": 196.8
+    },
+    {
+      "t": 104,
+      "hr": 142,
+      "pace_sec_per_km": 389.71161572351025,
+      "distance_m": 217.3
+    },
+    {
+      "t": 112,
+      "hr": 143,
+      "pace_sec_per_km": 395.41319994211585,
+      "distance_m": 237.7
+    },
+    {
+      "t": 120,
+      "hr": 144,
+      "pace_sec_per_km": 392.6187777616773,
+      "distance_m": 258.0
+    },
+    {
+      "t": 128,
+      "hr": 145,
+      "pace_sec_per_km": 389.71161572351025,
+      "distance_m": 278.4
+    },
+    {
+      "t": 136,
+      "hr": 145,
+      "pace_sec_per_km": 386.8471896491106,
+      "distance_m": 299.0
+    },
+    {
+      "t": 144,
+      "hr": 147,
+      "pace_sec_per_km": 382.7018875306623,
+      "distance_m": 319.9
+    },
+    {
+      "t": 152,
+      "hr": 147,
+      "pace_sec_per_km": 386.8471896491106,
+      "distance_m": 340.6
+    },
+    {
+      "t": 160,
+      "hr": 147,
+      "pace_sec_per_km": 382.7018875306623,
+      "distance_m": 361.6
+    },
+    {
+      "t": 168,
+      "hr": 148,
+      "pace_sec_per_km": 384.1721200834639,
+      "distance_m": 382.5
+    },
+    {
+      "t": 176,
+      "hr": 149,
+      "pace_sec_per_km": 382.7018875306623,
+      "distance_m": 403.4
+    },
+    {
+      "t": 184,
+      "hr": 149,
+      "pace_sec_per_km": 385.5049965418278,
+      "distance_m": 424.2
+    },
+    {
+      "t": 192,
+      "hr": 149,
+      "pace_sec_per_km": 378.64444820995135,
+      "distance_m": 445.0
+    },
+    {
+      "t": 200,
+      "hr": 149,
+      "pace_sec_per_km": 381.38825629360946,
+      "distance_m": 466.0
+    },
+    {
+      "t": 208,
+      "hr": 148,
+      "pace_sec_per_km": 381.38825629360946,
+      "distance_m": 486.9
+    },
+    {
+      "t": 216,
+      "hr": 147,
+      "pace_sec_per_km": 373.41299849559476,
+      "distance_m": 508.0
+    },
+    {
+      "t": 224,
+      "hr": 147,
+      "pace_sec_per_km": 385.5049965418278,
+      "distance_m": 529.1
+    },
+    {
+      "t": 232,
+      "hr": 148,
+      "pace_sec_per_km": 385.5049965418278,
+      "distance_m": 549.8
+    },
+    {
+      "t": 240,
+      "hr": 150,
+      "pace_sec_per_km": 391.08331270364533,
+      "distance_m": 570.4
+    },
+    {
+      "t": 248,
+      "hr": 150,
+      "pace_sec_per_km": 394.01101572698315,
+      "distance_m": 590.8
+    },
+    {
+      "t": 256,
+      "hr": 151,
+      "pace_sec_per_km": 392.6187777616773,
+      "distance_m": 611.2
+    },
+    {
+      "t": 264,
+      "hr": 152,
+      "pace_sec_per_km": 385.5049965418278,
+      "distance_m": 631.7
+    },
+    {
+      "t": 272,
+      "hr": 151,
+      "pace_sec_per_km": 385.5049965418278,
+      "distance_m": 652.5
+    },
+    {
+      "t": 280,
+      "hr": 151,
+      "pace_sec_per_km": 395.41319994211585,
+      "distance_m": 673.0
+    },
+    {
+      "t": 288,
+      "hr": 151,
+      "pace_sec_per_km": 396.98292131751674,
+      "distance_m": 693.1
+    },
+    {
+      "t": 296,
+      "hr": 151,
+      "pace_sec_per_km": 396.98292131751674,
+      "distance_m": 713.2
+    },
+    {
+      "t": 304,
+      "hr": 151,
+      "pace_sec_per_km": 392.6187777616773,
+      "distance_m": 733.5
+    },
+    {
+      "t": 312,
+      "hr": 151,
+      "pace_sec_per_km": 392.6187777616773,
+      "distance_m": 753.9
+    },
+    {
+      "t": 320,
+      "hr": 152,
+      "pace_sec_per_km": 388.3495073716709,
+      "distance_m": 774.4
+    },
+    {
+      "t": 328,
+      "hr": 152,
+      "pace_sec_per_km": 391.08331270364533,
+      "distance_m": 794.9
+    },
+    {
+      "t": 336,
+      "hr": 152,
+      "pace_sec_per_km": 396.98292131751674,
+      "distance_m": 815.2
+    },
+    {
+      "t": 344,
+      "hr": 151,
+      "pace_sec_per_km": 394.01101572698315,
+      "distance_m": 835.4
+    },
+    {
+      "t": 352,
+      "hr": 152,
+      "pace_sec_per_km": 391.08331270364533,
+      "distance_m": 855.8
+    },
+    {
+      "t": 360,
+      "hr": 152,
+      "pace_sec_per_km": 392.6187777616773,
+      "distance_m": 876.2
+    },
+    {
+      "t": 368,
+      "hr": 152,
+      "pace_sec_per_km": 392.6187777616773,
+      "distance_m": 896.7
+    },
+    {
+      "t": 376,
+      "hr": 151,
+      "pace_sec_per_km": 394.01101572698315,
+      "distance_m": 917.0
+    },
+    {
+      "t": 384,
+      "hr": 153,
+      "pace_sec_per_km": 389.71161572351025,
+      "distance_m": 937.6
+    },
+    {
+      "t": 392,
+      "hr": 154,
+      "pace_sec_per_km": 392.6187777616773,
+      "distance_m": 958.0
+    },
+    {
+      "t": 400,
+      "hr": 154,
+      "pace_sec_per_km": 389.71161572351025,
+      "distance_m": 978.5
+    },
+    {
+      "t": 408,
+      "hr": 155,
+      "pace_sec_per_km": 389.71161572351025,
+      "distance_m": 999.1
+    },
+    {
+      "t": 413,
+      "hr": 155,
+      "pace_sec_per_km": 389.71161572351025,
+      "distance_m": 1011.9
+    },
+    {
+      "t": 416,
+      "hr": 154,
+      "pace_sec_per_km": 552.4862053113338,
+      "distance_m": 1018.4
+    },
+    {
+      "t": 422,
+      "hr": 155,
+      "pace_sec_per_km": 700.2801251397036,
+      "distance_m": 1027.5
+    },
+    {
+      "t": 424,
+      "hr": 154,
+      "pace_sec_per_km": 480.53818208648215,
+      "distance_m": 1031.4
+    },
+    {
+      "t": 432,
+      "hr": 155,
+      "pace_sec_per_km": 408.9979661773251,
+      "distance_m": 1050.4
+    },
+    {
+      "t": 440,
+      "hr": 154,
+      "pace_sec_per_km": 399.8400755618185,
+      "distance_m": 1070.2
+    },
+    {
+      "t": 448,
+      "hr": 153,
+      "pace_sec_per_km": 388.3495073716709,
+      "distance_m": 1090.5
+    },
+    {
+      "t": 456,
+      "hr": 152,
+      "pace_sec_per_km": 385.5049965418278,
+      "distance_m": 1111.2
+    },
+    {
+      "t": 464,
+      "hr": 153,
+      "pace_sec_per_km": 392.6187777616773,
+      "distance_m": 1131.3
+    },
+    {
+      "t": 472,
+      "hr": 153,
+      "pace_sec_per_km": 377.35847698577027,
+      "distance_m": 1152.0
+    },
+    {
+      "t": 480,
+      "hr": 154,
+      "pace_sec_per_km": 382.7018875306623,
+      "distance_m": 1173.0
+    },
+    {
+      "t": 488,
+      "hr": 154,
+      "pace_sec_per_km": 320.92426835679635,
+      "distance_m": 1196.3
+    },
+    {
+      "t": 496,
+      "hr": 154,
+      "pace_sec_per_km": 373.41299849559476,
+      "distance_m": 1218.8
+    },
+    {
+      "t": 504,
+      "hr": 153,
+      "pace_sec_per_km": 381.38825629360946,
+      "distance_m": 1239.9
+    },
+    {
+      "t": 512,
+      "hr": 153,
+      "pace_sec_per_km": 386.8471896491106,
+      "distance_m": 1260.6
+    },
+    {
+      "t": 520,
+      "hr": 155,
+      "pace_sec_per_km": 384.1721200834639,
+      "distance_m": 1281.3
+    },
+    {
+      "t": 528,
+      "hr": 156,
+      "pace_sec_per_km": 388.3495073716709,
+      "distance_m": 1302.1
+    },
+    {
+      "t": 536,
+      "hr": 156,
+      "pace_sec_per_km": 384.1721200834639,
+      "distance_m": 1322.8
+    },
+    {
+      "t": 544,
+      "hr": 155,
+      "pace_sec_per_km": 384.1721200834639,
+      "distance_m": 1343.7
+    },
+    {
+      "t": 552,
+      "hr": 153,
+      "pace_sec_per_km": 384.1721200834639,
+      "distance_m": 1364.5
+    },
+    {
+      "t": 560,
+      "hr": 153,
+      "pace_sec_per_km": 384.1721200834639,
+      "distance_m": 1385.3
+    },
+    {
+      "t": 568,
+      "hr": 155,
+      "pace_sec_per_km": 373.41299849559476,
+      "distance_m": 1406.6
+    },
+    {
+      "t": 576,
+      "hr": 155,
+      "pace_sec_per_km": 384.1721200834639,
+      "distance_m": 1427.7
+    },
+    {
+      "t": 584,
+      "hr": 156,
+      "pace_sec_per_km": 380.0836123341151,
+      "distance_m": 1448.6
+    },
+    {
+      "t": 592,
+      "hr": 156,
+      "pace_sec_per_km": 380.0836123341151,
+      "distance_m": 1469.6
+    },
+    {
+      "t": 600,
+      "hr": 155,
+      "pace_sec_per_km": 365.76445203360845,
+      "distance_m": 1490.8
+    },
+    {
+      "t": 608,
+      "hr": 155,
+      "pace_sec_per_km": 343.52456043059163,
+      "distance_m": 1514.3
+    },
+    {
+      "t": 616,
+      "hr": 155,
+      "pace_sec_per_km": 354.8615941268148,
+      "distance_m": 1537.3
+    },
+    {
+      "t": 624,
+      "hr": 154,
+      "pace_sec_per_km": 384.1721200834639,
+      "distance_m": 1558.7
+    },
+    {
+      "t": 632,
+      "hr": 155,
+      "pace_sec_per_km": 377.35847698577027,
+      "distance_m": 1580.1
+    },
+    {
+      "t": 640,
+      "hr": 157,
+      "pace_sec_per_km": 373.41299849559476,
+      "distance_m": 1601.4
+    },
+    {
+      "t": 648,
+      "hr": 160,
+      "pace_sec_per_km": 368.3241368742226,
+      "distance_m": 1622.9
+    },
+    {
+      "t": 656,
+      "hr": 159,
+      "pace_sec_per_km": 376.08124487678,
+      "distance_m": 1644.4
+    },
+    {
+      "t": 664,
+      "hr": 159,
+      "pace_sec_per_km": 374.67217444272444,
+      "distance_m": 1665.7
+    },
+    {
+      "t": 672,
+      "hr": 160,
+      "pace_sec_per_km": 373.41299849559476,
+      "distance_m": 1687.1
+    },
+    {
+      "t": 680,
+      "hr": 159,
+      "pace_sec_per_km": 370.7823470890038,
+      "distance_m": 1708.6
+    },
+    {
+      "t": 688,
+      "hr": 158,
+      "pace_sec_per_km": 369.5491377943921,
+      "distance_m": 1730.3
+    },
+    {
+      "t": 696,
+      "hr": 159,
+      "pace_sec_per_km": 370.7823470890038,
+      "distance_m": 1751.8
+    },
+    {
+      "t": 704,
+      "hr": 160,
+      "pace_sec_per_km": 372.1622577271975,
+      "distance_m": 1773.5
+    },
+    {
+      "t": 712,
+      "hr": 160,
+      "pace_sec_per_km": 376.08124487678,
+      "distance_m": 1794.8
+    },
+    {
+      "t": 720,
+      "hr": 160,
+      "pace_sec_per_km": 363.2400989389464,
+      "distance_m": 1816.2
+    },
+    {
+      "t": 728,
+      "hr": 158,
+      "pace_sec_per_km": 363.2400989389464,
+      "distance_m": 1838.2
+    },
+    {
+      "t": 736,
+      "hr": 157,
+      "pace_sec_per_km": 358.4229439687277,
+      "distance_m": 1860.4
+    },
+    {
+      "t": 744,
+      "hr": 158,
+      "pace_sec_per_km": 364.564341550995,
+      "distance_m": 1882.5
+    },
+    {
+      "t": 752,
+      "hr": 158,
+      "pace_sec_per_km": 369.5491377943921,
+      "distance_m": 1904.3
+    },
+    {
+      "t": 760,
+      "hr": 159,
+      "pace_sec_per_km": 374.67217444272444,
+      "distance_m": 1925.7
+    },
+    {
+      "t": 768,
+      "hr": 159,
+      "pace_sec_per_km": 377.35847698577027,
+      "distance_m": 1947.1
+    },
+    {
+      "t": 776,
+      "hr": 160,
+      "pace_sec_per_km": 366.9724899072381,
+      "distance_m": 1968.5
+    },
+    {
+      "t": 784,
+      "hr": 161,
+      "pace_sec_per_km": 364.564341550995,
+      "distance_m": 1990.5
+    },
+    {
+      "t": 792,
+      "hr": 161,
+      "pace_sec_per_km": 346.86092116738604,
+      "distance_m": 2012.8
+    },
+    {
+      "t": 800,
+      "hr": 161,
+      "pace_sec_per_km": 362.05646980992464,
+      "distance_m": 2035.3
+    },
+    {
+      "t": 808,
+      "hr": 164,
+      "pace_sec_per_km": 364.564341550995,
+      "distance_m": 2057.5
+    },
+    {
+      "t": 816,
+      "hr": 163,
+      "pace_sec_per_km": 364.564341550995,
+      "distance_m": 2079.2
+    },
+    {
+      "t": 824,
+      "hr": 163,
+      "pace_sec_per_km": 369.5491377943921,
+      "distance_m": 2101.1
+    },
+    {
+      "t": 832,
+      "hr": 162,
+      "pace_sec_per_km": 364.564341550995,
+      "distance_m": 2122.9
+    },
+    {
+      "t": 840,
+      "hr": 161,
+      "pace_sec_per_km": 360.8805604617835,
+      "distance_m": 2145.1
+    },
+    {
+      "t": 848,
+      "hr": 161,
+      "pace_sec_per_km": 360.8805604617835,
+      "distance_m": 2167.1
+    },
+    {
+      "t": 856,
+      "hr": 162,
+      "pace_sec_per_km": 357.2704505685206,
+      "distance_m": 2189.4
+    },
+    {
+      "t": 864,
+      "hr": 159,
+      "pace_sec_per_km": 358.4229439687277,
+      "distance_m": 2211.8
+    },
+    {
+      "t": 872,
+      "hr": 160,
+      "pace_sec_per_km": 362.05646980992464,
+      "distance_m": 2233.9
+    },
+    {
+      "t": 880,
+      "hr": 162,
+      "pace_sec_per_km": 360.8805604617835,
+      "distance_m": 2256.1
+    },
+    {
+      "t": 888,
+      "hr": 162,
+      "pace_sec_per_km": 363.2400989389464,
+      "distance_m": 2278.0
+    },
+    {
+      "t": 896,
+      "hr": 162,
+      "pace_sec_per_km": 364.564341550995,
+      "distance_m": 2300.1
+    },
+    {
+      "t": 904,
+      "hr": 163,
+      "pace_sec_per_km": 365.76445203360845,
+      "distance_m": 2322.0
+    },
+    {
+      "t": 912,
+      "hr": 163,
+      "pace_sec_per_km": 354.8615941268148,
+      "distance_m": 2344.0
+    },
+    {
+      "t": 920,
+      "hr": 162,
+      "pace_sec_per_km": 355.9985740718736,
+      "distance_m": 2366.5
+    },
+    {
+      "t": 928,
+      "hr": 160,
+      "pace_sec_per_km": 353.73188341322646,
+      "distance_m": 2388.7
+    },
+    {
+      "t": 936,
+      "hr": 160,
+      "pace_sec_per_km": 359.5828969255833,
+      "distance_m": 2411.0
+    },
+    {
+      "t": 944,
+      "hr": 161,
+      "pace_sec_per_km": 355.9985740718736,
+      "distance_m": 2433.4
+    },
+    {
+      "t": 952,
+      "hr": 162,
+      "pace_sec_per_km": 352.4850326575479,
+      "distance_m": 2455.8
+    },
+    {
+      "t": 960,
+      "hr": 162,
+      "pace_sec_per_km": 380.0836123341151,
+      "distance_m": 2478.0
+    },
+    {
+      "t": 968,
+      "hr": 163,
+      "pace_sec_per_km": 360.8805604617835,
+      "distance_m": 2499.3
+    },
+    {
+      "t": 976,
+      "hr": 164,
+      "pace_sec_per_km": 366.9724899072381,
+      "distance_m": 2520.7
+    },
+    {
+      "t": 984,
+      "hr": 163,
+      "pace_sec_per_km": 373.41299849559476,
+      "distance_m": 2542.2
+    },
+    {
+      "t": 992,
+      "hr": 162,
+      "pace_sec_per_km": 372.1622577271975,
+      "distance_m": 2563.8
+    },
+    {
+      "t": 1000,
+      "hr": 163,
+      "pace_sec_per_km": 357.2704505685206,
+      "distance_m": 2585.9
+    },
+    {
+      "t": 1008,
+      "hr": 163,
+      "pace_sec_per_km": 357.2704505685206,
+      "distance_m": 2608.3
+    },
+    {
+      "t": 1016,
+      "hr": 162,
+      "pace_sec_per_km": 357.2704505685206,
+      "distance_m": 2630.7
+    },
+    {
+      "t": 1024,
+      "hr": 164,
+      "pace_sec_per_km": 363.2400989389464,
+      "distance_m": 2652.7
+    },
+    {
+      "t": 1032,
+      "hr": 162,
+      "pace_sec_per_km": 332.8894863992278,
+      "distance_m": 2675.5
+    },
+    {
+      "t": 1040,
+      "hr": 161,
+      "pace_sec_per_km": 377.35847698577027,
+      "distance_m": 2697.6
+    },
+    {
+      "t": 1048,
+      "hr": 162,
+      "pace_sec_per_km": 349.04013845420377,
+      "distance_m": 2719.9
+    },
+    {
+      "t": 1056,
+      "hr": 162,
+      "pace_sec_per_km": 364.564341550995,
+      "distance_m": 2742.3
+    },
+    {
+      "t": 1064,
+      "hr": 163,
+      "pace_sec_per_km": 372.1622577271975,
+      "distance_m": 2764.2
+    },
+    {
+      "t": 1072,
+      "hr": 165,
+      "pace_sec_per_km": 368.3241368742226,
+      "distance_m": 2785.7
+    },
+    {
+      "t": 1080,
+      "hr": 163,
+      "pace_sec_per_km": 321.8538666818911,
+      "distance_m": 2808.1
+    },
+    {
+      "t": 1082,
+      "hr": 163,
+      "pace_sec_per_km": 322.78889089495004,
+      "distance_m": 2814.3
+    },
+    {
+      "t": 1088,
+      "hr": 162,
+      "pace_sec_per_km": 354.8615941268148,
+      "distance_m": 2832.8
+    },
+    {
+      "t": 1096,
+      "hr": 170,
+      "pace_sec_per_km": 364.564341550995,
+      "distance_m": 2854.4
+    },
+    {
+      "t": 1098,
+      "hr": 170,
+      "pace_sec_per_km": 363.2400989389464,
+      "distance_m": 2859.9
+    },
+    {
+      "t": 1104,
+      "hr": 168,
+      "pace_sec_per_km": 369.5491377943921,
+      "distance_m": 2876.2
+    },
+    {
+      "t": 1112,
+      "hr": 165,
+      "pace_sec_per_km": 376.08124487678,
+      "distance_m": 2897.6
+    },
+    {
+      "t": 1120,
+      "hr": 165,
+      "pace_sec_per_km": 380.0836123341151,
+      "distance_m": 2919.1
+    },
+    {
+      "t": 1128,
+      "hr": 165,
+      "pace_sec_per_km": 365.76445203360845,
+      "distance_m": 2940.5
+    },
+    {
+      "t": 1136,
+      "hr": 166,
+      "pace_sec_per_km": 363.2400989389464,
+      "distance_m": 2962.4
+    },
+    {
+      "t": 1144,
+      "hr": 168,
+      "pace_sec_per_km": 384.1721200834639,
+      "distance_m": 2983.9
+    },
+    {
+      "t": 1152,
+      "hr": 165,
+      "pace_sec_per_km": 388.3495073716709,
+      "distance_m": 3004.2
+    },
+    {
+      "t": 1156,
+      "hr": 164,
+      "pace_sec_per_km": 296.03315387477124,
+      "distance_m": 3016.4
+    },
+    {
+      "t": 1160,
+      "hr": 165,
+      "pace_sec_per_km": 340.25179890840144,
+      "distance_m": 3028.7
+    },
+    {
+      "t": 1168,
+      "hr": 164,
+      "pace_sec_per_km": 352.4850326575479,
+      "distance_m": 3051.7
+    },
+    {
+      "t": 1176,
+      "hr": 164,
+      "pace_sec_per_km": 349.04013845420377,
+      "distance_m": 3074.4
+    },
+    {
+      "t": 1184,
+      "hr": 165,
+      "pace_sec_per_km": 343.52456043059163,
+      "distance_m": 3097.6
+    },
+    {
+      "t": 1192,
+      "hr": 165,
+      "pace_sec_per_km": 346.86092116738604,
+      "distance_m": 3120.8
+    },
+    {
+      "t": 1200,
+      "hr": 167,
+      "pace_sec_per_km": 315.25851880425114,
+      "distance_m": 3144.8
+    },
+    {
+      "t": 1208,
+      "hr": 167,
+      "pace_sec_per_km": 318.97926731802977,
+      "distance_m": 3169.7
+    },
+    {
+      "t": 1214,
+      "hr": 167,
+      "pace_sec_per_km": 304.5067065754016,
+      "distance_m": 3188.8
+    },
+    {
+      "t": 1216,
+      "hr": 168,
+      "pace_sec_per_km": 318.97926731802977,
+      "distance_m": 3195.1
+    },
+    {
+      "t": 1224,
+      "hr": 168,
+      "pace_sec_per_km": 345.66195606587405,
+      "distance_m": 3218.9
+    },
+    {
+      "t": 1232,
+      "hr": 167,
+      "pace_sec_per_km": 346.86092116738604,
+      "distance_m": 3241.8
+    },
+    {
+      "t": 1240,
+      "hr": 167,
+      "pace_sec_per_km": 342.348510336886,
+      "distance_m": 3265.4
+    },
+    {
+      "t": 1248,
+      "hr": 168,
+      "pace_sec_per_km": 328.7310919845039,
+      "distance_m": 3289.4
+    },
+    {
+      "t": 1256,
+      "hr": 168,
+      "pace_sec_per_km": 336.0214974080392,
+      "distance_m": 3313.6
+    },
+    {
+      "t": 1264,
+      "hr": 170,
+      "pace_sec_per_km": 327.76137700438437,
+      "distance_m": 3337.5
+    },
+    {
+      "t": 1272,
+      "hr": 171,
+      "pace_sec_per_km": 342.348510336886,
+      "distance_m": 3361.2
+    },
+    {
+      "t": 1280,
+      "hr": 169,
+      "pace_sec_per_km": 341.29692055152645,
+      "distance_m": 3384.6
+    },
+    {
+      "t": 1288,
+      "hr": 168,
+      "pace_sec_per_km": 352.4850326575479,
+      "distance_m": 3407.7
+    },
+    {
+      "t": 1296,
+      "hr": 168,
+      "pace_sec_per_km": 362.05646980992464,
+      "distance_m": 3430.1
+    },
+    {
+      "t": 1304,
+      "hr": 168,
+      "pace_sec_per_km": 370.7823470890038,
+      "distance_m": 3451.8
+    },
+    {
+      "t": 1312,
+      "hr": 169,
+      "pace_sec_per_km": 333.88982911875075,
+      "distance_m": 3474.6
+    },
+    {
+      "t": 1320,
+      "hr": 170,
+      "pace_sec_per_km": 322.78889089495004,
+      "distance_m": 3498.5
+    },
+    {
+      "t": 1328,
+      "hr": 169,
+      "pace_sec_per_km": 342.348510336886,
+      "distance_m": 3522.3
+    },
+    {
+      "t": 1336,
+      "hr": 171,
+      "pace_sec_per_km": 347.9471032641112,
+      "distance_m": 3545.2
+    },
+    {
+      "t": 1344,
+      "hr": 172,
+      "pace_sec_per_km": 340.25179890840144,
+      "distance_m": 3568.5
+    },
+    {
+      "t": 1352,
+      "hr": 174,
+      "pace_sec_per_km": 343.52456043059163,
+      "distance_m": 3592.5
+    },
+    {
+      "t": 1358,
+      "hr": 175,
+      "pace_sec_per_km": 315.25851880425114,
+      "distance_m": 3611.2
+    },
+    {
+      "t": 1360,
+      "hr": 175,
+      "pace_sec_per_km": 323.8341906905422,
+      "distance_m": 3617.4
+    },
+    {
+      "t": 1368,
+      "hr": 174,
+      "pace_sec_per_km": 354.8615941268148,
+      "distance_m": 3640.8
+    },
+    {
+      "t": 1376,
+      "hr": 173,
+      "pace_sec_per_km": 357.2704505685206,
+      "distance_m": 3663.1
+    },
+    {
+      "t": 1384,
+      "hr": 173,
+      "pace_sec_per_km": 352.4850326575479,
+      "distance_m": 3685.7
+    },
+    {
+      "t": 1392,
+      "hr": 172,
+      "pace_sec_per_km": 336.0214974080392,
+      "distance_m": 3708.5
+    },
+    {
+      "t": 1400,
+      "hr": 174,
+      "pace_sec_per_km": 342.348510336886,
+      "distance_m": 3732.3
+    },
+    {
+      "t": 1408,
+      "hr": 173,
+      "pace_sec_per_km": 347.9471032641112,
+      "distance_m": 3755.5
+    },
+    {
+      "t": 1413,
+      "hr": 173,
+      "pace_sec_per_km": 351.37034975905567,
+      "distance_m": 3769.9
+    }
+  ]
+}
