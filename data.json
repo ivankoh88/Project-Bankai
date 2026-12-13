@@ -1598,14 +1598,26 @@
     },
     {
       "date": "2026-12-12",
-      "resting_hr": 63,
+      "resting_hr": 51,
       "hrv_avg_ms": null,
       "sleep_seconds": null,
       "sleep_score": null,
-      "body_battery_low": 57,
+      "body_battery_low": 48,
       "body_battery_high": 79,
-      "stress_avg": 16,
-      "steps": 17393,
+      "stress_avg": 14,
+      "steps": 19639,
+      "training_readiness": null
+    },
+    {
+      "date": "2026-12-13",
+      "resting_hr": 50,
+      "hrv_avg_ms": 32,
+      "sleep_seconds": 29691,
+      "sleep_score": 93,
+      "body_battery_low": 61,
+      "body_battery_high": 100,
+      "stress_avg": 19,
+      "steps": 3630,
       "training_readiness": null
     }
   ],
@@ -2844,6 +2856,19 @@
       "max_hr": 175.0,
       "training_effect_aerobic": 3.0,
       "training_effect_anaerobic": 0.0
+    },
+    {
+      "id": 25379673344,
+      "name": "HYROX!",
+      "type": "indoor_cardio",
+      "start_local": "2026-12-13 14:40:02",
+      "duration_seconds": 4408.76318359375,
+      "distance_m": 0.0,
+      "calories": 1127.0,
+      "avg_hr": 181.0,
+      "max_hr": 195.0,
+      "training_effect_aerobic": 5.0,
+      "training_effect_anaerobic": 2.5
     }
   ]
 }
