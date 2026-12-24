@@ -1730,14 +1730,26 @@
     },
     {
       "date": "2026-12-23",
-      "resting_hr": null,
+      "resting_hr": 110,
       "hrv_avg_ms": null,
       "sleep_seconds": null,
       "sleep_score": null,
-      "body_battery_low": null,
-      "body_battery_high": null,
-      "stress_avg": null,
-      "steps": null,
+      "body_battery_low": 19,
+      "body_battery_high": 24,
+      "stress_avg": 40,
+      "steps": 7943,
+      "training_readiness": null
+    },
+    {
+      "date": "2026-12-24",
+      "resting_hr": 100,
+      "hrv_avg_ms": null,
+      "sleep_seconds": null,
+      "sleep_score": null,
+      "body_battery_low": 76,
+      "body_battery_high": 89,
+      "stress_avg": 54,
+      "steps": 3517,
       "training_readiness": null
     }
   ],
@@ -3015,6 +3027,32 @@
       "max_hr": 168.0,
       "training_effect_aerobic": 3.0999999046325684,
       "training_effect_anaerobic": 0.0
+    },
+    {
+      "id": 25483748734,
+      "name": "Treadmill Running",
+      "type": "treadmill_running",
+      "start_local": "2026-12-23 21:05:50",
+      "duration_seconds": 2490.777099609375,
+      "distance_m": 6000.0,
+      "calories": 388.0,
+      "avg_hr": 134.0,
+      "max_hr": 143.0,
+      "training_effect_aerobic": 2.0999999046325684,
+      "training_effect_anaerobic": 0.0
+    },
+    {
+      "id": 25488423183,
+      "name": "Engine",
+      "type": "hiit",
+      "start_local": "2026-12-24 06:31:17",
+      "duration_seconds": 1993.553955078125,
+      "distance_m": 0.0,
+      "calories": 384.0,
+      "avg_hr": 147.0,
+      "max_hr": 176.0,
+      "training_effect_aerobic": 2.9000000953674316,
+      "training_effect_anaerobic": 2.299999952316284
     }
   ]
 }
