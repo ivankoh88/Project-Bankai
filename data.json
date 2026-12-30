@@ -1802,14 +1802,26 @@
     },
     {
       "date": "2026-12-29",
-      "resting_hr": 99,
+      "resting_hr": 65,
       "hrv_avg_ms": null,
       "sleep_seconds": null,
       "sleep_score": null,
-      "body_battery_low": 47,
+      "body_battery_low": 30,
       "body_battery_high": 81,
-      "stress_avg": 40,
-      "steps": 2868,
+      "stress_avg": 29,
+      "steps": 5152,
+      "training_readiness": null
+    },
+    {
+      "date": "2026-12-30",
+      "resting_hr": 91,
+      "hrv_avg_ms": null,
+      "sleep_seconds": null,
+      "sleep_score": null,
+      "body_battery_low": 82,
+      "body_battery_high": 90,
+      "stress_avg": 42,
+      "steps": 2253,
       "training_readiness": null
     }
   ],
@@ -3152,6 +3164,19 @@
       "max_hr": 176.0,
       "training_effect_aerobic": 3.200000047683716,
       "training_effect_anaerobic": 2.299999952316284
+    },
+    {
+      "id": 25549869526,
+      "name": "Push Pull Lift",
+      "type": "other",
+      "start_local": "2026-12-30 06:25:26",
+      "duration_seconds": 2487.839111328125,
+      "distance_m": 0.0,
+      "calories": 291.0,
+      "avg_hr": 117.0,
+      "max_hr": 153.0,
+      "training_effect_aerobic": 1.600000023841858,
+      "training_effect_anaerobic": 1.100000023841858
     }
   ]
 }
