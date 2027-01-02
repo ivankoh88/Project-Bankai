@@ -1838,6 +1838,18 @@
     },
     {
       "date": "2027-01-01",
+      "resting_hr": 69,
+      "hrv_avg_ms": null,
+      "sleep_seconds": null,
+      "sleep_score": null,
+      "body_battery_low": 21,
+      "body_battery_high": 46,
+      "stress_avg": 36,
+      "steps": 12218,
+      "training_readiness": null
+    },
+    {
+      "date": "2027-01-02",
       "resting_hr": null,
       "hrv_avg_ms": null,
       "sleep_seconds": null,
@@ -3226,6 +3238,32 @@
       "avg_hr": 137.0,
       "max_hr": 154.0,
       "training_effect_aerobic": 1.5,
+      "training_effect_anaerobic": 0.0
+    },
+    {
+      "id": 25573524272,
+      "name": "Engine",
+      "type": "hiit",
+      "start_local": "2027-01-01 14:54:35",
+      "duration_seconds": 558.0859985351562,
+      "distance_m": 0.0,
+      "calories": 92.0,
+      "avg_hr": 133.0,
+      "max_hr": 167.0,
+      "training_effect_aerobic": 2.200000047683716,
+      "training_effect_anaerobic": 2.0999999046325684
+    },
+    {
+      "id": 25573607827,
+      "name": "Engine",
+      "type": "hiit",
+      "start_local": "2027-01-01 15:29:08",
+      "duration_seconds": 466.43798828125,
+      "distance_m": 0.0,
+      "calories": 108.0,
+      "avg_hr": 167.0,
+      "max_hr": 180.0,
+      "training_effect_aerobic": 2.200000047683716,
       "training_effect_anaerobic": 0.0
     }
   ]
